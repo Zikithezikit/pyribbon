@@ -32,7 +32,7 @@ jobs:
       - uses: actions/checkout@v7
       # Configuration (identifiers, archs, test command) lives in [tool.cibuildwheel] in pyproject.toml. The first abi3
       # wheel (cp311-abi3) is built once and re-tested on 3.12-3.14; cp310 is built non-limited.
-      - uses: pypa/cibuildwheel@v4.3.5
+      - uses: pypa/cibuildwheel@v4.4.0
         env:
           CIBW_ARCHS_LINUX: auto
       - uses: actions/upload-artifact@v7
